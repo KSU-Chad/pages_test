@@ -3,7 +3,7 @@ title: "Getting Started — Launching Your RAS 212 Simulation Environment"
 date: 2026-09-02 09:00:00 -0600
 categories: [Getting Started, Lab Setup]
 tags: [docker, docker-desktop, ros2, gazebo, simulation, kasmvnc, setup]
-pin: true
+pin: false
 ---
 
 # RAS 212 — Starting Your Simulation Environment
